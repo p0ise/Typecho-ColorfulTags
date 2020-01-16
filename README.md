@@ -1,17 +1,23 @@
 # Typecho-ColorfulTags
-彩色3D标签云插件，原生JS实现。
 
+彩色3D标签云插件，一键生成好看的彩色3D标签云
+
+![效果图][1]![效果图][2]![效果图][3]
 
 ## 食用方法
 
-解压后重命名文件夹为ColorfulTags，激活插件，在插件设置中设置标签云容器ID，如果没有就手动添加一个再到后台完成设置。
-
-
-
+ 1. 解压后重命名为ColorfulTags文件
+ 2. 在插件设置中设置标签云容器CSS选择器
+![通用版版后台设置][4]
 
 ## 插件地址
 
 Github地址：<https://github.com/p0ise/Typecho-ColorfulTags>
 
 码云地址：<https://gitee.com/ETAS/Typecho-ColorfulTags>
+
+
+## 实现参考
+彩色3D标签云插件，原生JS实现。
+
 
