@@ -14,7 +14,6 @@
 
 Github地址：<https://github.com/p0ise/Typecho-ColorfulTags>
 
-码云地址：<https://gitee.com/ETAS/Typecho-ColorfulTags>
 
 
 ## 实现参考
